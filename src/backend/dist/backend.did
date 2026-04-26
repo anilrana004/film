@@ -1,0 +1,18 @@
+type Enquiry = 
+ record {
+   budget: text;
+   createdAt: int;
+   email: text;
+   id: nat;
+   name: text;
+   phone: text;
+   projectDate: text;
+   projectDescription: text;
+   "service": text;
+ };
+service : {
+  getEnquiries: () -> (vec Enquiry) query;
+  getEnquiryCount: () -> (nat) query;
+  submitEnquiry: (name: text, email: text, phone: text, "service": text,
+   projectDate: text, budget: text, description: text) -> (nat);
+}

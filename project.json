@@ -1,0 +1,29 @@
+{
+  "overview": "RB Production (Raturi Brothers Enterprise) is a premium cinematic multimedia production house based in Dehradun, Uttarakhand. Their website showcases their work in wedding films, corporate brand films, documentaries, event coverage, commercial photography, and music video production — with a bold cinematic dark luxury aesthetic.",
+  "features": [
+    "Cinematic dark luxury design with gold accents and Playfair Display typography",
+    "Full-page animated hero with letterbox loading screen and Ken Burns effect",
+    "8-page website: Home, About, Services, Portfolio, Case Studies, Contact",
+    "Horizontal scroll portfolio carousel and filterable masonry grid",
+    "5-testimonial auto-rotating carousel",
+    "3 detailed case study pages with full production narratives",
+    "Contact form with backend storage",
+    "PWA with offline fallback page",
+    "Custom gold cursor, scroll progress bar, floating WhatsApp button",
+    "Mobile-first with bottom navigation bar and thumb-friendly CTAs"
+  ],
+  "category": "portfolio-creative-agency",
+  "tags": [
+    "photography",
+    "videography",
+    "production",
+    "portfolio",
+    "cinematic",
+    "dark-luxury",
+    "pwa",
+    "wedding",
+    "documentary",
+    "corporate"
+  ],
+  "last_updated": "2026-04-24T15:28:46.817Z"
+}

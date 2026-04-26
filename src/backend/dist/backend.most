@@ -1,0 +1,23 @@
+// Version: 1.0.0
+type Enquiry__351155562 =
+  {
+    budget : Text;
+    createdAt : Int;
+    email : Text;
+    id : Nat;
+    name : Text;
+    phone : Text;
+    projectDate : Text;
+    projectDescription : Text;
+    service : Text
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable enquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Enquiry__351155562]];
+      var elementIndex : Nat__490723111
+    }
+};
