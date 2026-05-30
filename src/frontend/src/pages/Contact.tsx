@@ -1,4 +1,4 @@
-import { useActor } from "@caffeineai/core-infrastructure";
+import { useActor } from "../hooks/useActor";
 import {
   CheckCircle,
   Facebook,

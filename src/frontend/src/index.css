@@ -111,7 +111,6 @@
     color: #f5f0e8;
     font-family: var(--font-body);
     @apply antialiased;
-    cursor: none;
   }
 
   @media (hover: none) and (pointer: coarse) {

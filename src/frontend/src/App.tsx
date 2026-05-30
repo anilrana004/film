@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { HelmetProvider } from "react-helmet-async";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { Toaster } from "sonner";
-import CustomCursor from "./components/CustomCursor";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import Footer from "./components/Footer";
 import LoadingScreen from "./components/LoadingScreen";
@@ -64,7 +63,6 @@ function AppLayout() {
       </main>
       <Footer />
       <FloatingWhatsApp />
-      <CustomCursor />
       <Toaster
         position="bottom-right"
         toastOptions={{

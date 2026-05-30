@@ -50,10 +50,6 @@ const socialLinks = [
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const hostname =
-    typeof window !== "undefined"
-      ? window.location.hostname
-      : "rb-production.in";
 
   return (
     <footer style={{ backgroundColor: "#0A0A0A" }} data-ocid="footer.container">
@@ -322,22 +318,7 @@ export default function Footer() {
             >
               Terms of Service
             </button>
-            <span style={{ color: "#8A8A8A", opacity: 0.4 }}>|</span>
-            <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(hostname)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-body text-xs transition-smooth"
-              style={{ color: "#8A8A8A" }}
-              onMouseEnter={(e) => {
-                (e.target as HTMLElement).style.color = "#C9A84C";
-              }}
-              onMouseLeave={(e) => {
-                (e.target as HTMLElement).style.color = "#8A8A8A";
-              }}
-            >
-              Built with caffeine.ai
-            </a>
+
           </div>
         </div>
       </div>
